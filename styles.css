@@ -1,0 +1,203 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Banner CSS */
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #080808;
+  font-family:
+    IBM Plex Mono,
+    monospace;
+}
+
+.banner {
+  display: flex;
+  justify-content: space-between;
+  background-color: #1b1b1b;
+  height: 70px;
+  margin: 0 85px;
+  border-radius: 0 0 8px 8px;
+  width: auto;
+}
+
+.left-section {
+  width: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 0 0 95px;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 70px;
+  width: auto;
+  height: 18px;
+}
+
+.nav-links a {
+  color: #9c9c9c;
+  text-decoration: none;
+  width: auto;
+  height: 18px;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 1%;
+}
+
+.right-section {
+  display: flex;
+  width: auto;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 95px 0 0;
+}
+
+.navimages {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+/* End of Banner CSS */
+/* Main Content CSS */
+.main-content {
+  display: flex;
+  flex-grow: 1;
+  justify-content: space-between;
+  align-items: center;
+  margin: 50px 85px;
+}
+
+.left-content {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+}
+.left-content h1 {
+  display: flex;
+  justify-content: left;
+  font-family: Raleway, sans-serif;
+  color: white;
+  font-weight: 800;
+  font-style: bold;
+  font-size: 44px;
+  line-height: 100%;
+  padding: 0 0 30px 0;
+}
+.left-content p {
+  color: #9c9c9c;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 24px;
+  letter-spacing: 1%;
+  padding: 0 0 30px 0;
+}
+
+.right-content {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+}
+
+.right-content .imagebox {
+  border-radius: 300px;
+  overflow: hidden;
+}
+
+.contact-button {
+  background-color: #3f8e00;
+  color: white;
+  border: 1px solid #3f8e00;
+  box-shadow: 1px 5px 30px #62ba1b;
+  padding: 21px 64px 21px 64px;
+  font-size: 16px;
+  gap: 10px;
+  width: 307px;
+  height: 60px;
+  border-radius: 4px;
+  display: flex;
+  justify-content: center;
+}
+
+.contact-button:hover {
+  background-color: #62ba1b;
+  border: 1px solid #62ba1b;
+  cursor: pointer;
+}
+
+.vector-image {
+  width: 6px;
+  height: 10px;
+  gap: 10px;
+}
+
+.imagebox {
+  width: 350px;
+  height: 350px;
+  top: 150px;
+  left: 750px;
+}
+.imagebox img {
+  width: 100%;
+  height: 100%;
+}
+
+/* End of Main Content CSS */
+/* Footer CSS */
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: #080808;
+  margin: 0 85px;
+  border-radius: 0 0 8px 8px;
+}
+
+.footer h2 {
+  color: white;
+  text-align: left;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 1%;
+}
+
+.clientlogos {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  margin: 30px 0 45px 0;
+}
+
+.imgbox {
+  display: flex;
+  border: 1px #1b1b1b solid;
+  width: 160px;
+  height: 60px;
+  border-radius: 6px;
+  justify-content: center;
+  align-items: center;
+}
+
+.imgbox img {
+  width: 82.32px;
+  height: 20px;
+}
+/* End of Footer CSS */
